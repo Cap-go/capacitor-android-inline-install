@@ -12,16 +12,14 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "capacitor-ios", path: "../../../node_modules/@capacitor/ios"),
-        .package(name: "CapgoCapacitorAndroidInlineInstall", path: "../../../node_modules/.bun/@capgo+capacitor-android-inline-install@file+..+3a7ef322fa77d354/node_modules/@capgo/capacitor-android-inline-install"),
-        .package(name: "CapgoCapacitorUpdater", path: "../../../node_modules/.bun/@capgo+capacitor-updater@8.54.2+2e013bd82127cb03/node_modules/@capgo/capacitor-updater")
+        .package(name: "CapgoCapacitorAndroidInlineInstall", path: "../../../node_modules/.bun/@capgo+capacitor-android-inline-install@file+..+3a7ef322fa77d354/node_modules/@capgo/capacitor-android-inline-install")
     ],
     targets: [
         .target(
             name: "CapApp-SPM",
             dependencies: [
                 .product(name: "Capacitor", package: "capacitor-ios"),
-                .product(name: "CapgoCapacitorAndroidInlineInstall", package: "CapgoCapacitorAndroidInlineInstall"),
-                .product(name: "CapgoCapacitorUpdater", package: "CapgoCapacitorUpdater")
+                .product(name: "CapgoCapacitorAndroidInlineInstall", package: "CapgoCapacitorAndroidInlineInstall")
             ]
         )
     ]
