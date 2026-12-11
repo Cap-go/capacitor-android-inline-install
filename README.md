@@ -134,8 +134,6 @@ await AndroidInlineInstall.startInlineInstall({
 - Android: Supported, subject to Google Play eligibility and device support.
 - iOS/Web: Not supported; the method rejects with an informative error.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -145,6 +143,8 @@ await AndroidInlineInstall.startInlineInstall({
 - [`@capgo/capacitor-native-market`](https://github.com/Cap-go/capacitor-native-market) ([docs](https://capgo.app/docs/plugins/native-market/)) — Use `capacitor-android-inline-install` for in-app Play Store install overlays (eligible apps) or `capacitor-native-market` to open external Play Store / App Store pages.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
