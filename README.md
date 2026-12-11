@@ -136,6 +136,16 @@ await AndroidInlineInstall.startInlineInstall({
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-app-update`](https://github.com/Cap-go/capacitor-app-update) ([docs](https://capgo.app/docs/plugins/app-update/)) — Google Play Inline Install bottom-sheet overlay to install promoted apps without leaving your app (Android). In-app Play Store install sheet alternative to redirecting externally via `capacitor-native-market`.
+- [`@capgo/capacitor-native-market`](https://github.com/Cap-go/capacitor-native-market) ([docs](https://capgo.app/docs/plugins/native-market/)) — Use `capacitor-android-inline-install` for in-app Play Store install overlays (eligible apps) or `capacitor-native-market` to open external Play Store / App Store pages.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`startInlineInstall(...)`](#startinlineinstall)
